@@ -10,9 +10,9 @@ I’m particularly interested in building platforms that involve complex data fl
 
 ## Current Role
 
-Frontend Engineer at Harness, a platform that enables financial institutions to build donor and incentive programs.
+Full-stack Engineer at Harness, a platform that enables financial institutions to build donor and incentive programs.
 
-My work focuses on building scalable frontend systems in a multi-application Next.js architecture, collaborating closely with backend teams and contributing to platform-level features such as authentication, role-based permissions, and complex data flows.
+My work focuses on building scalable frontend systems in a multi-application Next.js architecture, and backend systems in Nest.js and legacy PHP.
 
 ## Tech Stack
 
@@ -29,6 +29,7 @@ My work focuses on building scalable frontend systems in a multi-application Nex
 - Express
 - Java (Spring Boot)
 - REST API architecture
+- PHP
 
 ### Data & Infrastructure
 - PostgreSQL
